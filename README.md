@@ -1,10 +1,11 @@
 # RecentTab
 
-**English** · [Deutsch](LIESMICH.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Dansk](README.da.md)
-
 A Total Commander WFX (File System) plugin that shows what you've been
 working on: recently modified and newly created files from the folders
 you care about, as one virtual panel.
+
+<img width="1638" height="812" alt="Screenshot_3009" src="https://github.com/user-attachments/assets/a8b02e0b-23c0-4f9f-9408-525633563c3b" />
+
 
 
 
